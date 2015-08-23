@@ -3,6 +3,7 @@
 When you run GTKfindit you will see 4 entry boxes in the dialog.
 
 from top to bottom:
+
 **search:** enter your search here (you may use wildcards like ? and * to broaden your search)
 
 **directory:** this is the directory to search under. GTKfindit will search ALL sub-directories.

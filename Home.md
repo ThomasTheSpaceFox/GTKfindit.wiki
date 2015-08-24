@@ -1,5 +1,6 @@
 # Welcome to the GTKfindit wiki!
 GTKfindit is a file search utility.
+![GTKfindit image](https://github.com/ThomasTheSpaceFox/GTKfindit/blob/master/icon48.png?raw=true)
 
 GTKfindit must be in /root/GTKfindit
 

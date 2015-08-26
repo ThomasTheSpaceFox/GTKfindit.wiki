@@ -2,7 +2,7 @@
 ![GTKfindit image](https://github.com/ThomasTheSpaceFox/GTKfindit/blob/master/icon48.png?raw=true)
 GTKfindit is a file search utility.
 
-GTKfindit must be in /root/GTKfindit
+GTKfindit is now portable but will probably no longer work under the root directory (If it worked at all for you) you can place it wherever you want now. try `/usr/lib/GTKfindit` if unsure.
 
 how do i use this? see wiki page: [[How-to|How-to]]
 

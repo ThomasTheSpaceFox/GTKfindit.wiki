@@ -2,7 +2,14 @@ geek stuff:
 
 **GTKfindit** is designed to search for a string (including wildcards like * and ?) in a specified path and all sub-directories under it.
 
- it uses find to generate a list of sub-directories in the directory entered.
-it then generates every possible filename and path combination of the search string entered, checking each one with a if then command coupled with a test -e check. if the generated filename and path exists it is sent to output (results.txt) and the value of counter.txt is read, then increased by one using bc, then written to. counter2.txt works in the same way except it is implemented to count the number of directories that contained results.
+GTKfindit uses `find` to search for files and sub-directories which match the string, under the specified directory.
 
-the end values of counter.txt and counter2.txt are used to print the number of results and the number of directories that results were located in.
+at the beginning of search2.sh info on the search as well as the start time is written to results.txt
+
+then find is run with the directory specified in `find.direct.txt` (stored as `$DIRECT`)
+
+and the (-name) search string specified in `find.it.txt` (stored as `$FINDIT`)  like so:
+
+`find "$DIRECT" -name "$FINDIT" >> results.txt`
+
+then some search info is printed  along with the end time of the search.
